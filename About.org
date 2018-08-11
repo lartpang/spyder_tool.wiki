@@ -1,7 +1,5 @@
 * 1
 
-Welcome to the spyder_tool wiki!
-
 关于这个仓库，类似的较为出名的有 [[https://github.com/BruceDone/awesome-crawler][awesome-crawler]]。
 
 但是我发现，该仓库是从丰富性的角度来定位的。所以为了保证内容的有效、能够真正的帮助到更多的像我这样的初学者，我考虑如下的发展方向，希望日后可以慢慢搞！
